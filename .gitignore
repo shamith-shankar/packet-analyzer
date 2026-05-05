@@ -1,0 +1,28 @@
+# Logs and Local Output
+threat_log.txt
+PRD.txt
+*.log
+
+# Python cache and compiled files
+__pycache__/
+pycache/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
